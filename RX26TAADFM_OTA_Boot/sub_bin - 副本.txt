@@ -1,0 +1,4 @@
+-input=.\boot\DefaultBuild\boot0000_1fff.mot
+-input=.\DefaultBuild\flash2000_ffff.mot
+-form=stype
+-output=.\DefaultBuild\boot_flash.mot

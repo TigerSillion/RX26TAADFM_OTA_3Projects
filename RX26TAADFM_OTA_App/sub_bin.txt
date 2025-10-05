@@ -1,0 +1,5 @@
+-input="..\\RX26TAADFM_OTA_Boot\\DefaultBuild\\RX26TAADFM_OTA_Boot.abs"
+-input="DefaultBuild\\RX26TAADFM_OTA_App.abs"
+-form=binary
+-output="boot_app.bin=FFFC0000-FFFFFFFF"
+

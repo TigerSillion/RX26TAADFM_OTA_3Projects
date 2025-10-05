@@ -1,0 +1,3 @@
+"C:\A_sw_workspace\csproject\RX26TAADFM_OTA_3Projects\RX26TAADFM_OTA_App\Bin\RX26TAADFM_OTA_App.bin"  -Binary -offset 0x0
+"C:\A_sw_workspace\csproject\RX26TAADFM_OTA_3Projects\RX26TAADFM_OTA_Boot\Bin\RX26TAADFM_OTA_Boot.bin" -Binary -offset 0x16000
+-o "C:\A_sw_workspace\csproject\RX26TAADFM_OTA_3Projects\RX26TAADFM_OTA_App\Bin\merged_boot_main.bin" -Binary

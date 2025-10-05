@@ -1,0 +1,622 @@
+Renesas Optimizing Linker (V3.05.00 )             14-Aug-2025 14:07:08
+
+*** Options ***
+
+-MAKEUD=DefaultBuild\RX26TAADFM_OTA_Boot.lk.ud
+-subcommand=DefaultBuild\RX26TAADFM_OTA_Boot.clnk
+-library=DefaultBuild\RX26TAADFM_OTA_Boot.lib
+-input=DefaultBuild\RX26TAADFM_OTA_Boot.obj
+-input=DefaultBuild\r_cg_hardware_setup.obj
+-input=DefaultBuild\r_smc_cgc.obj
+-input=DefaultBuild\r_smc_cgc_user.obj
+-input=DefaultBuild\r_smc_interrupt.obj
+-input=DefaultBuild\hwsetup.obj
+-input=DefaultBuild\dbsct.obj
+-input=DefaultBuild\lowlvl.obj
+-input=DefaultBuild\lowsrc.obj
+-input=DefaultBuild\mcu_locks.obj
+-input=DefaultBuild\resetprg.obj
+-input=DefaultBuild\r_bsp_common.obj
+-input=DefaultBuild\r_bsp_cpu.obj
+-input=DefaultBuild\r_bsp_interrupts.obj
+-input=DefaultBuild\r_bsp_locking.obj
+-input=DefaultBuild\r_bsp_mcu_startup.obj
+-input=DefaultBuild\r_bsp_software_interrupt.obj
+-input=DefaultBuild\r_rx_intrinsic_functions.obj
+-input=DefaultBuild\sbrk.obj
+-input=DefaultBuild\mcu_clocks.obj
+-input=DefaultBuild\mcu_init.obj
+-input=DefaultBuild\mcu_interrupts.obj
+-input=DefaultBuild\mcu_mapped_interrupts.obj
+-input=DefaultBuild\vecttbl.obj
+-input=DefaultBuild\Pin.obj
+-noprelink
+-output=DefaultBuild\RX26TAADFM_OTA_Boot.abs
+-vect=_undefined_interrupt_source_isr
+-list=DefaultBuild\RX26TAADFM_OTA_Boot.map
+-show=symbol,total_size
+-nooptimize
+-start=SU,SI,B_1,R_1,B_2,R_2,B,R/00000004,PResetPRG,C_1,C_2,C,C$*,D*,W*,L,P/FFFC0000,EXCEPTVECT/FFFFFF80,RESETVECT/FFFFFFFC
+-rom=D=R,D_1=R_1,D_2=R_2
+-nologo
+-end
+
+*** Error information ***
+
+*** Mapping List ***
+
+SECTION                            START      END         SIZE   ALIGN
+SU
+                                  00000004  00001003      1000   4
+SI
+                                  00001004  00001403       400   4
+B_1
+                                  00001404  0000142b        28   1
+R_1
+                                  0000142c  0000147b        50   1
+B_2
+                                  0000147c  00001483         8   2
+R_2
+                                  00001484  00001484         0   1
+B
+                                  00001484  00001bb3       730   4
+R
+                                  00001bb4  00001cab        f8   4
+$ADDR_C_120040
+                                  00120040  00120043         4   1
+$ADDR_C_120048
+                                  00120048  0012004b         4   1
+$ADDR_C_120050
+                                  00120050  0012006f        20   1
+$ADDR_C_1200A0
+                                  001200a0  001200a3         4   1
+PResetPRG
+                                  fffc0000  fffc0055        56   1
+C_1
+                                  fffc0056  fffc0056         0   1
+C_2
+                                  fffc0056  fffc005b         6   2
+C
+                                  fffc005c  fffc00d3        78   4
+C$DSEC
+                                  fffc00d4  fffc00f7        24   4
+C$BSEC
+                                  fffc00f8  fffc010f        18   4
+C$VECT
+                                  fffc0110  fffc050f       400   4
+D
+                                  fffc0510  fffc0607        f8   4
+D_1
+                                  fffc0608  fffc0657        50   1
+D_2
+                                  fffc0658  fffc0658         0   1
+W
+                                  fffc0658  fffc0658         0   4
+W_1
+                                  fffc0658  fffc0667        10   1
+W_2
+                                  fffc0668  fffc0668         0   2
+L
+                                  fffc0668  fffc06ad        46   4
+P
+                                  fffc06ae  fffc1d5e      16b1   1
+EXCEPTVECT
+                                  ffffff80  fffffffb        7c   4
+RESETVECT
+                                  fffffffc  ffffffff         4   4
+
+*** Total Section Size ***
+
+RAMDATA SECTION:  00001ca8 Byte(s)
+ROMDATA SECTION:  00000704 Byte(s)
+PROGRAM SECTION:  00001707 Byte(s)
+
+*** Symbol List ***
+
+SECTION=
+FILE=                               START        END    SIZE
+  SYMBOL                            ADDR        SIZE    INFO      COUNTS  OPT
+
+SECTION=SU
+FILE=DefaultBuild\resetprg.obj
+                                  00000004  00001003      1000
+
+SECTION=SI
+FILE=DefaultBuild\resetprg.obj
+                                  00001004  00001403       400
+
+SECTION=B_1
+FILE=DefaultBuild\lowsrc.obj
+                                  00001404  0000142b        28
+  _flmod
+                                  00001404        14   data ,g         * 
+  _sml_buf
+                                  00001418        14   data ,g         * 
+
+SECTION=R_1
+FILE=xfiles
+                                  0000142c  0000147b        50
+  _ebuf
+                                  0000142c        50   data ,l         * 
+
+SECTION=B_2
+FILE=DefaultBuild\r_bsp_cpu.obj
+                                  0000147c  00001483         8
+  _s_protect_counters
+                                  0000147c         8   data ,l         * 
+
+SECTION=B
+FILE=DefaultBuild\lowsrc.obj
+                                  00001484  000014d3        50
+  __Files
+                                  00001484        50   data ,g         * 
+FILE=DefaultBuild\mcu_locks.obj
+                                  000014d4  00001677       1a4
+  _g_bsp_Locks
+                                  000014d4       1a4   data ,g         * 
+FILE=DefaultBuild\r_bsp_interrupts.obj
+                                  00001678  000017ab       134
+  _g_bsp_vectors
+                                  00001678       134   data ,l         * 
+FILE=DefaultBuild\sbrk.obj
+                                  000017ac  00001baf       404
+  __s1ptr
+                                  000017ac         4   data ,g         * 
+  _s_heap_area
+                                  000017b0       400   data ,l         * 
+FILE=_errno
+                                  00001bb0  00001bb3         4
+  __errno
+                                  00001bb0         4   data ,g         * 
+
+SECTION=R
+FILE=DefaultBuild\lowsrc.obj
+                                  00001bb4  00001bc7        14
+  _env_list
+                                  00001bb4        10   data ,g         * 
+  _environ
+                                  00001bc4         4   data ,g         * 
+FILE=DefaultBuild\sbrk.obj
+                                  00001bc8  00001bcb         4
+  _sp_brk
+                                  00001bc8         4   data ,l         * 
+FILE=xfiles
+                                  00001bcc  00001ca3        d8
+  __Stdin
+                                  00001bcc        48   data ,g         * 
+  __Stdout
+                                  00001c14        48   data ,g         * 
+  __Stderr
+                                  00001c5c        48   data ,g         * 
+FILE=malloc
+                                  00001ca4  00001cab         8
+  __Aldata
+                                  00001ca4         8   data ,g         * 
+
+SECTION=$ADDR_C_120040
+FILE=DefaultBuild\vecttbl.obj
+                                  00120040  00120043         4
+  ___SPCCreg
+                                  00120040         4   data ,g         * 
+
+SECTION=$ADDR_C_120048
+FILE=DefaultBuild\vecttbl.obj
+                                  00120048  0012004b         4
+  ___TMEFreg
+                                  00120048         4   data ,g         * 
+
+SECTION=$ADDR_C_120050
+FILE=DefaultBuild\vecttbl.obj
+                                  00120050  0012006f        20
+  ___OSIS1reg
+                                  00120050         4   data ,g         * 
+  ___OSIS2reg
+                                  00120054         4   data ,g         * 
+  ___OSIS3reg
+                                  00120058         4   data ,g         * 
+  ___OSIS4reg
+                                  0012005c         4   data ,g         * 
+  ___TMINFreg
+                                  00120060         4   data ,g         * 
+  ___MDEreg
+                                  00120064         4   data ,g         * 
+  ___OFS0reg
+                                  00120068         4   data ,g         * 
+  ___OFS1reg
+                                  0012006c         4   data ,g         * 
+
+SECTION=$ADDR_C_1200A0
+FILE=DefaultBuild\vecttbl.obj
+                                  001200a0  001200a3         4
+  ___FAWreg
+                                  001200a0         4   data ,g         * 
+
+SECTION=PResetPRG
+FILE=DefaultBuild\resetprg.obj
+                                  fffc0000  fffc0055        56
+  _PowerON_Reset_PC
+                                  fffc0000        56   entry,g         * 
+
+SECTION=C_2
+FILE=DefaultBuild\r_bsp_cpu.obj
+                                  fffc0056  fffc005b         6
+  _s_prcr_masks
+                                  fffc0056         6   data ,l         * 
+
+SECTION=C
+FILE=DefaultBuild\dbsct.obj
+                                  fffc005c  fffc0073        18
+  __CTBL
+                                  fffc005c        18   data ,g         * 
+FILE=_nfiles
+                                  fffc0074  fffc0077         4
+  __nfiles
+                                  fffc0074         4   data ,g         * 
+FILE=xfoprep
+                                  fffc0078  fffc00bf        48
+  _init$1
+                                  fffc0078        48   data ,l         * 
+FILE=xfopen
+                                  fffc00c0  fffc00cf        10
+  _rwacc$1
+                                  fffc00c0        10   data ,l         * 
+FILE=_sbrk_si
+                                  fffc00d0  fffc00d3         4
+  __sbrk_size
+                                  fffc00d0         4   data ,g         * 
+
+SECTION=C$DSEC
+FILE=DefaultBuild\dbsct.obj
+                                  fffc00d4  fffc00f7        24
+  __DTBL
+                                  fffc00d4        24   data ,g         * 
+
+SECTION=C$BSEC
+FILE=DefaultBuild\dbsct.obj
+                                  fffc00f8  fffc010f        18
+  __BTBL
+                                  fffc00f8        18   data ,g         * 
+
+SECTION=C$VECT
+FILE=DefaultBuild\resetprg.obj
+                                  fffc0110  fffc050f       400
+
+SECTION=D
+FILE=DefaultBuild\lowsrc.obj
+                                  fffc0510  fffc0523        14
+FILE=DefaultBuild\sbrk.obj
+                                  fffc0524  fffc0527         4
+FILE=xfiles
+                                  fffc0528  fffc05ff        d8
+FILE=malloc
+                                  fffc0600  fffc0607         8
+
+SECTION=D_1
+FILE=xfiles
+                                  fffc0608  fffc0657        50
+
+SECTION=W_1
+FILE=DefaultBuild\r_bsp_cpu.obj
+                                  fffc0658  fffc0667        10
+
+SECTION=L
+FILE=DefaultBuild\dbsct.obj
+                                  fffc0668  fffc066b         4
+  _deadSpace
+                                  fffc0668         4   data ,g         * 
+FILE=DefaultBuild\lowsrc.obj
+                                  fffc066c  fffc06ad        42
+
+SECTION=P
+FILE=DefaultBuild\RX26TAADFM_OTA_Boot.obj
+                                  fffc06ae  fffc06ae         1
+  _main
+                                  fffc06ae         1   func ,g         * 
+FILE=DefaultBuild\r_cg_hardware_setup.obj
+                                  fffc06af  fffc06e6        38
+  _r_undefined_exception
+                                  fffc06af         1   func ,g         * 
+  _R_Systeminit
+                                  fffc06b0        37   func ,g         * 
+FILE=DefaultBuild\r_smc_cgc.obj
+                                  fffc06e7  fffc06ea         4
+  _R_CGC_Create
+                                  fffc06e7         4   func ,g         * 
+FILE=DefaultBuild\r_smc_cgc_user.obj
+                                  fffc06eb  fffc06eb         1
+  _R_CGC_Create_UserInit
+                                  fffc06eb         1   func ,g         * 
+FILE=DefaultBuild\r_smc_interrupt.obj
+                                  fffc06ec  fffc06ec         1
+  _R_Interrupt_Create
+                                  fffc06ec         1   func ,g         * 
+FILE=DefaultBuild\hwsetup.obj
+                                  fffc06ed  fffc070b        1f
+  _hardware_setup
+                                  fffc06ed        10   func ,g         * 
+  _output_ports_configure
+                                  fffc06fd         2   func ,l         * 
+  _interrupts_configure
+                                  fffc06ff         2   func ,l         * 
+  _peripheral_modules_enable
+                                  fffc0701         4   func ,l         * 
+  _bsp_volsr_initial_configure
+                                  fffc0705         7   func ,l         * 
+FILE=DefaultBuild\lowlvl.obj
+                                  fffc070c  fffc072d        22
+  _charput
+                                  fffc070c        10   func ,g         * 
+  _charget
+                                  fffc071c        12   func ,g         * 
+FILE=DefaultBuild\lowsrc.obj
+                                  fffc072e  fffc08b4       187
+  _init_iolib
+                                  fffc072e        84   func ,g         * 
+  _close_all
+                                  fffc07b2        2a   func ,g         * 
+  _open
+                                  fffc07dc        67   func ,g         * 
+  _close
+                                  fffc0843         3   func ,g         * 
+  _write
+                                  fffc0846        37   func ,g         * 
+  _read
+                                  fffc087d        34   func ,g         * 
+  _lseek
+                                  fffc08b1         4   func ,g         * 
+FILE=DefaultBuild\r_bsp_common.obj
+                                  fffc08b5  fffc0985        d1
+  _R_BSP_GetVersion
+                                  fffc08b5         6   func ,g         * 
+  _R_BSP_GetIClkFreqHz
+                                  fffc08bb         4   func ,g         * 
+  _R_BSP_SoftwareDelay
+                                  fffc08bf        c7   func ,g         * 
+FILE=DefaultBuild\r_bsp_cpu.obj
+                                  fffc0986  fffc0b2d       1a8
+  _R_BSP_InterruptsDisable
+                                  fffc0986         9   func ,g         * 
+  _R_BSP_InterruptsEnable
+                                  fffc098f         9   func ,g         * 
+  _R_BSP_CpuInterruptLevelRead
+                                  fffc0998         8   func ,g         * 
+  _R_BSP_CpuInterruptLevelWrite
+                                  fffc09a0        5c   func ,g         * 
+  _R_BSP_RegisterProtectEnable
+                                  fffc09fc        67   func ,g         * 
+  _R_BSP_RegisterProtectDisable
+                                  fffc0a63        5d   func ,g         * 
+  _R_BSP_VoltageLevelSetting
+                                  fffc0ac0        38   func ,g         * 
+  _R_BSP_SoftwareReset
+                                  fffc0af8        11   func ,g         * 
+  _bsp_register_protect_open
+                                  fffc0b09        12   func ,g         * 
+  _bsp_ram_initialize
+                                  fffc0b1b        13   func ,g         * 
+FILE=DefaultBuild\r_bsp_interrupts.obj
+                                  fffc0b2e  fffc0f4d       420
+  _R_BSP_InterruptRequestEnable
+                                  fffc0b2e         e   func ,g         * 
+  _R_BSP_InterruptRequestDisable
+                                  fffc0b3c         e   func ,g         * 
+  _bsp_interrupt_open
+                                  fffc0b4a        1a   func ,g         * 
+  _R_BSP_InterruptWrite
+                                  fffc0b64        31   func ,g         * 
+  _R_BSP_InterruptRead
+                                  fffc0b95        1b   func ,g         * 
+  _R_BSP_InterruptControl
+                                  fffc0bb0        75   func ,g         * 
+  _bsp_fit_interrupts_control
+                                  fffc0c25        43   func ,l         * 
+  _bsp_gr_int_enable_disable
+                                  fffc0c68       138   func ,l         * 
+  _excep_supervisor_inst_isr
+                                  fffc0da0        28   func ,g         * 
+  _excep_access_isr
+                                  fffc0dc8        28   func ,g         * 
+  _excep_undefined_inst_isr
+                                  fffc0df0        28   func ,g         * 
+  _excep_floating_point_isr
+                                  fffc0e18        32   func ,g         * 
+  _non_maskable_isr
+                                  fffc0e4a        ad   func ,g         * 
+  _undefined_interrupt_source_isr
+                                  fffc0ef7        28   func ,g         * 
+  _bus_error_isr
+                                  fffc0f1f        2f   func ,g         * 
+FILE=DefaultBuild\r_bsp_locking.obj
+                                  fffc0f4e  fffc0f7d        30
+  _R_BSP_SoftwareLock
+                                  fffc0f4e        10   func ,g         * 
+  _R_BSP_SoftwareUnlock
+                                  fffc0f5e         6   func ,g         * 
+  _R_BSP_HardwareLock
+                                  fffc0f64         d   func ,g         * 
+  _R_BSP_HardwareUnlock
+                                  fffc0f71         d   func ,g         * 
+FILE=DefaultBuild\r_rx_intrinsic_functions.obj
+                                  fffc0f7e  fffc10f2       175
+  _R_BSP_ChangeToUserMode
+                                  fffc0f7e        20   func ,g         * 
+  _R_BSP_SetBPSW
+                                  fffc0f9e         4   func ,g         * 
+  _R_BSP_GetBPSW
+                                  fffc0fa2        11   func ,g         * 
+  _R_BSP_SetBPC
+                                  fffc0fb3         4   func ,g         * 
+  _R_BSP_GetBPC
+                                  fffc0fb7        11   func ,g         * 
+  _R_BSP_SetEXTB
+                                  fffc0fc8         4   func ,g         * 
+  _R_BSP_GetEXTB
+                                  fffc0fcc        11   func ,g         * 
+  _R_BSP_MoveToAccHiLong
+                                  fffc0fdd         4   func ,g         * 
+  _R_BSP_MoveToAccLoLong
+                                  fffc0fe1         4   func ,g         * 
+  _R_BSP_MoveFromAccHiLong
+                                  fffc0fe5        11   func ,g         * 
+  _R_BSP_MoveFromAccMiLong
+                                  fffc0ff6        11   func ,g         * 
+  _R_BSP_BitSet
+                                  fffc1007         4   func ,g         * 
+  _R_BSP_BitClear
+                                  fffc100b         4   func ,g         * 
+  _R_BSP_BitReverse
+                                  fffc100f         4   func ,g         * 
+  _R_BSP_CalcSine_Cosine
+                                  fffc1013        11   func ,g         * 
+  _R_BSP_CalcAtan_SquareRoot
+                                  fffc1024        1c   func ,g         * 
+  _R_BSP_CalcSine_Cosine_Fpn
+                                  fffc1040        18   func ,g         * 
+  _R_BSP_CalcSine_Fpn
+                                  fffc1058        17   func ,g         * 
+  _R_BSP_CalcCosine_Fpn
+                                  fffc106f        17   func ,g         * 
+  _R_BSP_CalcAtan_SquareRoot_Fpn
+                                  fffc1086        28   func ,g         * 
+  _R_BSP_CalcAtan_Fpn
+                                  fffc10ae        1e   func ,g         * 
+  _R_BSP_CalcSquareRoot_Fpn
+                                  fffc10cc        27   func ,g         * 
+FILE=DefaultBuild\sbrk.obj
+                                  fffc10f3  fffc1113        21
+  _sbrk
+                                  fffc10f3        21   func ,g         * 
+FILE=DefaultBuild\mcu_clocks.obj
+                                  fffc1114  fffc1238       125
+  _get_iclk_freq_hz
+                                  fffc1114        7e   func ,g         * 
+  _mcu_clock_setup
+                                  fffc1192         0   func ,g         * 
+  _operating_frequency_set
+                                  fffc1192        55   func ,l         * 
+  _clock_source_select
+                                  fffc11e7        52   func ,l         * 
+FILE=DefaultBuild\mcu_init.obj
+                                  fffc1239  fffc12cf        97
+  _bsp_non_existent_port_init
+                                  fffc1239        97   func ,g         * 
+FILE=DefaultBuild\mcu_interrupts.obj
+                                  fffc12d0  fffc17c9       4fa
+  _bsp_interrupt_enable_disable
+                                  fffc12d0        c0   func ,g         * 
+  _group_bl0_handler_isr
+                                  fffc1390       138   func ,l         * 
+  _group_bl1_handler_isr
+                                  fffc14c8       19e   func ,l         * 
+  _group_bl2_handler_isr
+                                  fffc1666        8e   func ,l         * 
+  _group_al0_handler_isr
+                                  fffc16f4        9f   func ,l         * 
+  _group_al1_handler_isr
+                                  fffc1793        37   func ,l         * 
+FILE=DefaultBuild\mcu_mapped_interrupts.obj
+                                  fffc17ca  fffc1870        a7
+  _bsp_mapped_interrupt_open
+                                  fffc17ca        a7   func ,g         * 
+FILE=DefaultBuild\Pin.obj
+                                  fffc1871  fffc1871         1
+  _R_Pins_Create
+                                  fffc1871         1   func ,g         * 
+FILE=freopen
+                                  fffc1872  fffc189e        2d
+  _freopen
+                                  fffc1872        2d   func ,g         * 
+FILE=fclose
+                                  fffc189f  fffc18f2        54
+  _fclose
+                                  fffc189f        54   func ,g         * 
+FILE=__COM_DIV64u
+                                  fffc18f3  fffc198b        99
+  __COM_DIV64u
+                                  fffc18f3         0   none ,g         * 
+  _Loop_Init
+                                  fffc18fd         0   none ,l         * 
+  _Loop
+                                  fffc1905         0   none ,l         * 
+  _DivStart
+                                  fffc1911         0   none ,l         * 
+  _Success
+                                  fffc191f         0   none ,l         * 
+  _DivEnd
+                                  fffc192b         0   none ,l         * 
+  IXI6DIV
+                                  fffc1930         0   none ,l         * 
+  IXI4DIV
+                                  fffc1942         0   none ,l         * 
+  IXI2DIV
+                                  fffc1952         0   none ,l         * 
+  I8I2DIV
+                                  fffc195a         0   none ,l         * 
+  I4I2DIV
+                                  fffc1988         0   none ,l         * 
+  _i8divU_End
+                                  fffc198b         0   none ,l         * 
+FILE=__initsct
+                                  fffc198c  fffc19d5        4a
+  __INITSCT
+                                  fffc198c         0   none ,g         * 
+  loop1
+                                  fffc199e         0   none ,l         * 
+  next_loop1
+                                  fffc19ac         0   none ,l         * 
+  loop3
+                                  fffc19be         0   none ,l         * 
+  next_loop3
+                                  fffc19cf         0   none ,l         * 
+FILE=fflush
+                                  fffc19d6  fffc1a57        82
+  _fflush
+                                  fffc19d6        82   func ,g         * 
+FILE=xfoprep
+                                  fffc1a58  fffc1b29        d2
+  __Foprep
+                                  fffc1a58        d2   func ,g         * 
+FILE=xfofind
+                                  fffc1b2a  fffc1bb6        8d
+  __Fofind
+                                  fffc1b2a        44   func ,g         * 
+  __Fofree
+                                  fffc1b6e        49   func ,g         * 
+FILE=free
+                                  fffc1bb7  fffc1c38        82
+  _free
+                                  fffc1bb7        82   func ,g         * 
+FILE=xfopen
+                                  fffc1c39  fffc1c68        30
+  __Fopen
+                                  fffc1c39        30   func ,g         * 
+FILE=malloc
+                                  fffc1c69  fffc1d43        db
+  _findmem
+                                  fffc1c69        79   func ,l         * 
+  _malloc
+                                  fffc1ce2        62   func ,g         * 
+FILE=xgetmem
+                                  fffc1d44  fffc1d5e        1b
+  __Getmem
+                                  fffc1d44        1b   func ,g         * 
+
+SECTION=EXCEPTVECT
+FILE=DefaultBuild\vecttbl.obj
+                                  ffffff80  fffffffb        7c
+  _Except_Vectors
+                                  ffffff80        7c   data ,g         * 
+
+SECTION=RESETVECT
+FILE=DefaultBuild\vecttbl.obj
+                                  fffffffc  ffffffff         4
+  _Reset_Vector
+                                  fffffffc         4   data ,g         * 
+
+*** Unfilled Areas ***
+
+AREA                                START    END
+
+*** Delete Symbols ***
+
+SYMBOL                                SIZE    INFO

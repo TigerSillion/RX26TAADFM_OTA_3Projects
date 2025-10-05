@@ -1,0 +1,298 @@
+QualityReport
+2025年8月14日 17:13:21
+
+------ Start build(RX26TAADFM_OTA_Boot, Bin) ------
+C:\Program Files (x86)\Renesas Electronics\CS+\CC\CC-RX\V3.05.00\Bin\rlink.exe -MAKEUD=Bin\RX26TAADFM_OTA_Boot.lk.ud -subcommand=Bin\RX26TAADFM_OTA_Boot.clnk
+Renesas Optimizing Linker Completed
+------ Build ended(Error:0, Warning:0)(RX26TAADFM_OTA_Boot, Bin) ------
+
+--- CommandFile 1 ---
+Bin\RX26TAADFM_OTA_Boot.clnk :
+-library=Bin\RX26TAADFM_OTA_Boot.lib
+-input=Bin\RX26TAADFM_OTA_Boot.obj
+-input=Bin\r_cg_hardware_setup.obj
+-input=Bin\r_smc_cgc.obj
+-input=Bin\r_smc_cgc_user.obj
+-input=Bin\r_smc_interrupt.obj
+-input=Bin\hwsetup.obj
+-input=Bin\dbsct.obj
+-input=Bin\lowlvl.obj
+-input=Bin\lowsrc.obj
+-input=Bin\mcu_locks.obj
+-input=Bin\resetprg.obj
+-input=Bin\r_bsp_common.obj
+-input=Bin\r_bsp_cpu.obj
+-input=Bin\r_bsp_interrupts.obj
+-input=Bin\r_bsp_locking.obj
+-input=Bin\r_bsp_mcu_startup.obj
+-input=Bin\r_bsp_software_interrupt.obj
+-input=Bin\r_rx_intrinsic_functions.obj
+-input=Bin\sbrk.obj
+-input=Bin\mcu_clocks.obj
+-input=Bin\mcu_init.obj
+-input=Bin\mcu_interrupts.obj
+-input=Bin\mcu_mapped_interrupts.obj
+-input=Bin\vecttbl.obj
+-input=Bin\Pin.obj
+-noprelink
+-output=Bin\RX26TAADFM_OTA_Boot.abs
+-vect=_undefined_interrupt_source_isr
+-list=Bin\RX26TAADFM_OTA_Boot.map
+-show=symbol,total_size
+-nooptimize
+-start=SU,SI,B_1,R_1,B_2,R_2,B,R/00000004,PResetPRG,C_1,C_2,C,C$*,D*,W*,L,P/FFFFE000,EXCEPTVECT/FFFFFF80,RESETVECT/FFFFFFFC
+-rom=D=R,D_1=R_1,D_2=R_2
+-nologo
+-end
+-input=Bin\RX26TAADFM_OTA_Boot.abs
+-output=Bin\RX26TAADFM_OTA_Boot.bin
+-form=binary
+-end
+-input=Bin\RX26TAADFM_OTA_Boot.abs
+-output=Bin\RX26TAADFM_OTA_Boot.bin=FFFFE000-FFFFFFFF
+-form=binary
+-space=FF
+-exit
+
+
+--- SHA1 hash value of output files ---
+C:\A_sw_workspace\csproject\RX26TAADFM_OTA_3Projects\RX26TAADFM_OTA_Boot\Bin\RX26TAADFM_OTA_Boot.abs: c2609a10ba0464e9e0d23ddc3d106f11b2bb1069
+C:\A_sw_workspace\csproject\RX26TAADFM_OTA_3Projects\RX26TAADFM_OTA_Boot\Bin\RX26TAADFM_OTA_Boot.bin: 2a3c6e40c58fca687cd8e8753ef393e947c6c5de
+C:\A_sw_workspace\csproject\RX26TAADFM_OTA_3Projects\RX26TAADFM_OTA_Boot\Bin\RX26TAADFM_OTA_Boot.bin: 2a3c6e40c58fca687cd8e8753ef393e947c6c5de
+
+
+--- System Information ---
+*OS Version
+ Microsoft Windows 10 Enterprise (-, 10.0.19045, WOW64)
+*Language
+ 中文(中国)
+*.NET Framework Version
+ Microsoft .NET Framework 4 [.NET 4.8 or later] (528372)
+*WebView2 Version
+ 138.0.3351.83
+
+--- Application Information ---
+*Product Name
+ CS+ for CC
+*Package Version
+ V8.14.00  [02 Jun 2025]
+*Version
+ V9.14.00.04 [25 Apr 2025]
+*Assembly Version
+ 3.12.10.1
+*Sales Area
+ Japan
+*Product License
+ Compiler Professional V2 for RX (CC-RX) Node Locked License(permanent); Compiler V1 for RX (CC-RX) Node Locked License(permanent); Compiler Professional V1 for RL78 (CC-RL) Node Locked License(permanent); Compiler Professional V3 for RX (CC-RX) Node Locked License(permanent); 
+*Execution Place
+ C:\Program Files (x86)\Renesas Electronics\CS+\CC
+*Memory Usage
+ *Private Working Set
+  249 MB
+ *Number of GDI Objects
+  2039
+ *Number of USER Objects
+  986
+ *Opened Files
+  0 editors, 0 files, 0 KB
+
+--- Build Tool Plug-in Information ---
+RH850 Build tool CC-RH Plug-in
+ *Version
+  V8.14.00.01 [10 Apr 2025]
+ *Assembly Version
+  1.1.10.12
+ *DLL File Name
+  BuildToolCCRH.dll
+RL78 Build tool CC-RL Plug-in
+ *Version
+  V8.14.00.01 [10 Apr 2025]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  BuildToolCCRL.dll
+RX Build tool CC-RX Plug-in
+ *Version
+  V8.14.00.01 [10 Apr 2025]
+ *Assembly Version
+  3.12.10.1
+ *DLL File Name
+  BuildToolCCRX.dll
+RH850 Build tool GHS CCRH850 Plug-in
+ *Version
+  V1.11.00.01 [18 Apr 2025]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  BuildToolGHSCCRH850.dll
+
+--- Debug Tool Plug-in Information ---
+Debugger Collection Plug-in
+ *Version
+  V8.14.00.02 [08 May 2025]
+ *Assembly Version
+  2.12.10.1
+ *DLL File Name
+  DebugToolCollection.dll
+
+--- Other Plug-in Information ---
+Code Generator Plug-in for RH850
+ *Version
+  V1.02.02.05 [25 May 2018]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  CodeGeneratorRH850.dll
+Code Generator Plug-in
+ *Version
+  V4.08.06.01 [28 Oct 2022]
+ *Assembly Version
+  3.0.0.0
+ *DLL File Name
+  CodePart.dll
+Code Generator/PinView Plug-in
+ *Version
+  V2.10.07.02 [08 Nov 2021]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  CodePart2.dll
+Debug Console Plug-in
+ *Version
+  V8.09.00.03 [24 Nov 2022]
+ *Assembly Version
+  8.9.0.0
+ *DLL File Name
+  DebugConsole.dll
+Quick and Effective tool solution - QE
+ *Version
+  V9.14.00.02 [08 Apr 2025]
+ *Assembly Version
+  1.15.10.16
+ *DLL File Name
+  InCarTools.dll
+Pin Configurator Plug-in
+ *Version
+  V1.54.01.01 [31 Jul 2014]
+ *Assembly Version
+  1.6.10.23
+ *DLL File Name
+  PinConfig.dll
+Program Analyzer Plug-in
+ *Version
+  V4.13.00.03 [24 May 2023]
+ *Assembly Version
+  3.12.11.9
+ *DLL File Name
+  ProgramAnalyzer.dll
+IronPython Console Plug-in
+ *Version
+  V1.49.00.02 [08 Nov 2024]
+ *Assembly Version
+  1.6.10.23
+ *DLL File Name
+  PythonConsole.dll
+Editor plug-in DLL
+ *Version
+  V1.21.00.01 [09 Apr 2025]
+ *Assembly Version
+  1.1.0.0
+ *DLL File Name
+  SEditor.dll
+Smart Configurator for RH850 Communication Plug-in
+ *Version
+  V1.02.07.02 [12 May 2023]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  SmcCodePartRH850.dll
+Smart Configurator for RL78 Communication Plug-in
+ *Version
+  V1.00.11.01 [25 Nov 2024]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  SmcCodePartRL78.dll
+Smart Configurator for RX Communication Plug-in
+ *Version
+  V1.02.26.01 [20 Feb 2025]
+ *Assembly Version
+  1.0.0.0
+ *DLL File Name
+  SmcCodePartRX.dll
+Stack Usage Tracer
+ *Version
+  V1.05.00.02 [30 Jul 2014]
+ *Assembly Version
+  1.30.11.15
+ *DLL File Name
+  Stk.dll
+Update Manager Plug-in
+ *Version
+  V2.05.00.04 [30 May 2025]
+ *Assembly Version
+  1.25.4.17
+ *DLL File Name
+  Update.dll
+
+Debug Tool Common Interface
+ *Version
+  V8.14.00.02 [08 May 2025]
+ *Assembly Version
+  3.12.10.1
+ *DLL File Name
+  CommonDebuggerInterface.dll
+Device Information Common Interface
+ *Version
+  V9.14.00.02 [08 Apr 2025]
+ *Assembly Version
+  3.0.0.0
+ *DLL File Name
+  DeviceInformation.dll
+
+--- Main Project Information ---
+C:\A_sw_workspace\csproject\RX26TAADFM_OTA_3Projects\RX26TAADFM_OTA_Boot\RX26TAADFM_OTA_Boot.mtpj
+Microcontroller Information
+ *R5F526TAAxFM
+  *File Name: Version
+   RX_Productlist.xml: V3.170001
+   R5F526TAAxFM_common.xml: V3.17.00
+   -: -
+   -: -
+   RX26T.ddi: 1.10A
+  
+
+Build Tool Information
+ *CC-RX
+   * Version of plug-in(*.dll)
+     V8.14.00.05 [07 May 2025]
+   * The Version of the Compiler Package
+     V3.05.00
+  
+
+Debug Tool Information
+ *RX E2 Lite
+  Debugger Library V8.14.00.02 [08 May 2025]
+  
+
+Other Tool Information
+ *None
+
+ *None
+
+ *None
+
+ *None
+
+ *Program Analyzer
+  *Version
+   V4.13.00.03 [24 May 2023]
+
+ *None
+
+ *None
+
+ *Smart Configurator
+ *None
+
+
