@@ -1,0 +1,16 @@
+<svg xml:lang="zh-CN" xmlns="http://www.w3.org/2000/svg" width="1100" height="562" viewBox="0 0 1100 562" role="img" aria-label="三条历史产物路径及不同的复位向量">
+<rect width="1100" height="562" rx="18" fill="#f5f8fb"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, DejaVu Sans, Arial, sans-serif" fill="#17354b"><text x="35" y="45" font-size="26" font-weight="bold">文件名不能作为版本标识</text>
+<text x="35" y="76" font-size="16" fill="#496579">对已提交产物逐字节检查，非工具链重新构建结果</text>
+<rect x="36" y="110" width="1027" height="105" rx="10" fill="#e1f2ec" stroke="#8abcaa"/>
+<text x="58" y="139" font-size="20" font-weight="bold">根目录 merged_boot_app.bin · 98,304 字节</text>
+<text x="58" y="169" font-size="17">完全等于 App Bin（90,112） + Boot Bin（8,192）</text><text x="58" y="194" font-size="17" fill="#12634c">复位 → 0xFFFFE000（位于镜像内）</text>
+<rect x="36" y="234" width="1027" height="110" rx="10" fill="#fce9d5" stroke="#d9ab6d"/>
+<text x="58" y="263" font-size="20" font-weight="bold">App/Bin/merged_boot_app.bin · 同为 98,304 字节</text>
+<text x="58" y="293" font-size="17">与根目录文件相比，有 12,847 个字节位置不同</text><text x="58" y="319" font-size="17" fill="#9b5022">复位 → 0xFFFC0000（位于该镜像之外）</text>
+<rect x="36" y="364" width="1027" height="110" rx="10" fill="#fff" stroke="#c4d5df"/>
+<text x="58" y="394" font-size="20" font-weight="bold">Boot 裁剪的 MOT 与 Hex 输出 · 仅含向量的构建产物</text>
+<text x="58" y="423" font-size="17">仅含 128 字节带地址的有效载荷：0xFFFFFF80–0xFFFFFFFF</text>
+<text x="58" y="450" font-size="17">复位 → 0xFFFC0000；文件在 0xFFFFE000 处无代码。</text>
+<text x="36" y="516" font-size="18" font-weight="bold" fill="#875616">验证地址 + 有效载荷 + 复位指针，不可只看文件大小。</text>
+</g></svg>

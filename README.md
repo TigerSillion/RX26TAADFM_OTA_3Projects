@@ -46,7 +46,7 @@
 
 ## 3. 为什么 0x16000 不是烧录地址？
 
-![线性 Flash 地址与文件偏移](docs/images/flash-layout.svg)
+![线性 Flash 地址与文件偏移](docs/images/flash-layout-zh.svg)
 
 Bin 链接命令的 -start 指定 section 的绝对地址，而 -output=...bin=起止地址 指定裸 BIN 导出范围。Boot 的 PResetPRG 起点 FFFFE000，EXCEPTVECT 放 FFFFFF80，RESETVECT 放 FFFFFFFC；导出范围 FFFFE000–FFFFFFFF，-space=FF。App 的程序区起点 FFFE8000，导出范围 FFFE8000–FFFFDFFF，填充 FF。两个工程独立链接时都保留固定异常/复位向量，所以直接合并两份完整带地址 MOT 会有固定向量冲突；当前 App 裁剪固定向量，让 Boot 镜像提供最终向量。
 
@@ -82,7 +82,7 @@ Boot Bin 的 P 末端至固定向量之前还有 0xFFFFFF80−0xFFFFFD5F=0x221 B
 
 ## 4. 镜像合并成功，不代表 Boot 跳到 App
 
-![复位向量和启动路径](docs/images/reset-paths.svg)
+![复位向量和启动路径](docs/images/reset-paths-zh.svg)
 
 .mtpj 对应的 [Boot BSP resetprg](RX26TAADFM_OTA_Boot/src/smc_gen/r_bsp/mcu/all/resetprg.c) / [App BSP resetprg](RX26TAADFM_OTA_App/src/smc_gen/r_bsp/mcu/all/resetprg.c) 设置 INTB 和 EXTB，初始化时钟、C runtime、RAM、BSP 中断回调和寄存器保护，做硬件初始化、设置 PSW，再进入 main。参看 [Boot 固定向量](RX26TAADFM_OTA_Boot/src/smc_gen/r_bsp/mcu/rx26t/vecttbl.c) / [App 固定向量](RX26TAADFM_OTA_App/src/smc_gen/r_bsp/mcu/rx26t/vecttbl.c)。
 
@@ -108,7 +108,7 @@ Boot Bin 的 P 末端至固定向量之前还有 0xFFFFFF80−0xFFFFFD5F=0x221 B
 
 ## 6. 同名 BIN 为何不能互换？
 
-![历史镜像逐字节比较](docs/images/artifact-check.svg)
+![历史镜像逐字节比较](docs/images/artifact-check-zh.svg)
 
 本次离线读取已提交文件，解析 S-record/Intel HEX 的记录类型、地址、字节数和 checksum，比较裸 BIN。未执行板卡操作，未重新编译 CS+。
 

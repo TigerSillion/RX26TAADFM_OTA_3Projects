@@ -1,0 +1,27 @@
+<svg xml:lang="zh-CN" xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570" role="img" aria-label="RX26T Flash 地址映射、合并镜像映射及复位向量">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#347f87"/></marker></defs>
+<rect width="1100" height="570" rx="18" fill="#f5f8fb"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, DejaVu Sans, Arial, sans-serif" fill="#17354b">
+<text x="38" y="46" font-size="27" font-weight="bold">96 KiB 镜像不等于 256 KiB 地址空间</text>
+<text x="38" y="77" font-size="16" fill="#496579">根据 Bin 链接命令推导的线性 Flash 布局 · 比例近似</text>
+<text x="50" y="138" font-size="17" font-weight="bold">代码闪存</text>
+<rect x="156" y="105" width="530" height="74" rx="7" fill="#e2e9ef" stroke="#b6c4ce"/>
+<rect x="686" y="105" width="290" height="74" rx="7" fill="#88cacc"/>
+<rect x="976" y="105" width="49" height="74" rx="7" fill="#f0b25b"/>
+<text x="178" y="136" font-size="19" font-weight="bold">合并 BIN 之外的 160 KiB</text><text x="178" y="160" font-size="15">此文件未保留或擦除此区间</text>
+<text x="705" y="136" font-size="17" font-weight="bold">APP 范围 · 88 KiB</text><text x="705" y="161" font-size="15">0xFFFE8000–0xFFFFDFFF</text>
+<path d="M1002 181 V223 H717" stroke="#347f87" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="156" y="200" font-size="15">0xFFFC0000</text><text x="646" y="200" font-size="15">0xFFFE8000</text>
+<text x="666" y="240" font-size="17" font-weight="bold" fill="#875616">Boot · 8 KiB · 0xFFFFE000–0xFFFFFFFF</text>
+<text x="50" y="302" font-size="18" font-weight="bold">根目录 merged_boot_app.bin</text>
+<rect x="50" y="319" width="890" height="67" rx="7" fill="#88cacc"/>
+<rect x="940" y="319" width="80" height="67" rx="7" fill="#f0b25b"/>
+<text x="70" y="347" font-size="19" font-weight="bold">90,112 字节：APP Bin（相对偏移 0）</text>
+<text x="70" y="371" font-size="15">基地址 0xFFFE8000 需另外指定；BIN 不含地址。</text>
+<text x="950" y="346" font-size="17" font-weight="bold">Boot</text><text x="950" y="369" font-size="15">8,192 B</text>
+<text x="50" y="413" font-size="15">0x00000</text><text x="816" y="413" font-size="15">0x16000</text><text x="900" y="430" font-size="15">0x18000</text>
+<path d="M979 389 V441 H745" stroke="#347f87" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="45" y="444" width="978" height="88" rx="8" fill="#fff" stroke="#cbdce2"/>
+<text x="65" y="475" font-size="18" font-weight="bold">末尾 4 字节（偏移 0x17FFC） → 0xFFFFFFFC 处的复位向量</text>
+<text x="65" y="505" font-size="17">00 E0 FF FF（小端序） → PC 0xFFFFE000。不会自动跳转至 APP。</text>
+</g></svg>
